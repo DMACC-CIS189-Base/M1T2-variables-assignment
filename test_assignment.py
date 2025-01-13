@@ -21,8 +21,6 @@ def test_size():
     assert isinstance(assignment.size, float)
 
 def test_print_statements():
-    """Check if both print statements are present"""
-    with open('assignment.py', 'r') as file:
-        content = file.read()
-        assert 'print(f"{assignment.quantity} {assignment.item}s size {assignment.size}")' in content
-        assert 'print(f"{assignment.item}s are $")' in content
+    # Check the captured output
+    assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in captured.out
+    assert f"{assignment.item}s are ${price}" in captured.out
