@@ -3,7 +3,7 @@
       {
         "name": "Check for docstring",
         "setup": "",
-        "run": "python3 -m unittest test_assignment.TestAssignment.test_docstring",
+        "run": "pytest test_assignment.py::test_docstring",
         "input": "",
         "output": "",
         "comparison": "included",
@@ -12,7 +12,7 @@
       {
         "name": "Check quantity variable",
         "setup": "",
-        "run": "python3 -m unittest test_assignment.TestAssignment.test_quantity",
+        "run": "pytest test_assignment.py::test_quantity",
         "input": "",
         "output": "",
         "comparison": "included",
@@ -21,7 +21,7 @@
       {
         "name": "Check item variable",
         "setup": "",
-        "run": "python3 -m unittest test_assignment.TestAssignment.test_item",
+        "run": "pytest test_assignment.py::test_item",
         "input": "",
         "output": "",
         "comparison": "included",
@@ -30,7 +30,7 @@
       {
         "name": "Check size variable",
         "setup": "",
-        "run": "python3 -m unittest test_assignment.TestAssignment.test_size",
+        "run": "pytest test_assignment.py::test_size",
         "input": "",
         "output": "",
         "comparison": "included",
@@ -39,7 +39,7 @@
       {
         "name": "Check print statements",
         "setup": "",
-        "run": "python3 -m unittest test_assignment.TestAssignment.test_print_statements",
+        "run": "pytest test_assignment.py::test_print_statements",
         "input": "",
         "output": "",
         "comparison": "included",
