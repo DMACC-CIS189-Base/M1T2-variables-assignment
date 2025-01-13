@@ -1,0 +1,49 @@
+{
+    "tests": [
+      {
+        "name": "Check for docstring",
+        "setup": "",
+        "run": "python3 -m unittest test_assignment.TestAssignment.test_docstring",
+        "input": "",
+        "output": "",
+        "comparison": "included",
+        "points": 1
+      },
+      {
+        "name": "Check quantity variable",
+        "setup": "",
+        "run": "python3 -m unittest test_assignment.TestAssignment.test_quantity",
+        "input": "",
+        "output": "",
+        "comparison": "included",
+        "points": 1
+      },
+      {
+        "name": "Check item variable",
+        "setup": "",
+        "run": "python3 -m unittest test_assignment.TestAssignment.test_item",
+        "input": "",
+        "output": "",
+        "comparison": "included",
+        "points": 1
+      },
+      {
+        "name": "Check size variable",
+        "setup": "",
+        "run": "python3 -m unittest test_assignment.TestAssignment.test_size",
+        "input": "",
+        "output": "",
+        "comparison": "included",
+        "points": 1
+      },
+      {
+        "name": "Check print statements",
+        "setup": "",
+        "run": "python3 -m unittest test_assignment.TestAssignment.test_print_statements",
+        "input": "",
+        "output": "",
+        "comparison": "included",
+        "points": 1
+      }
+    ]
+  }
