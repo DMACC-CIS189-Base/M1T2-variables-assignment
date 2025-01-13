@@ -22,7 +22,7 @@ def test_size():
 
 def test_print_statements():
     # Run the assignment script
-    result = subprocess.run(['python3', 'assignment.py'])
+    result = subprocess.run(['python', 'assignment.py'],capture_output=True, text=True)
 
     # Check the captured output
     assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in result.stdout
