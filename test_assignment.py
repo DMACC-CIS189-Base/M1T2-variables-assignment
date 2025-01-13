@@ -21,6 +21,12 @@ def test_size():
     assert isinstance(assignment.size, float)
 
 def test_print_statements():
+    # Run the assignment script
+    subprocess.run(['python3', 'assignment.py'])
+
+    # Capture the output
+    captured = capsys.readouterr()
+
     # Check the captured output
     assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in captured.out
     assert f"{assignment.item}s are ${price}" in captured.out
