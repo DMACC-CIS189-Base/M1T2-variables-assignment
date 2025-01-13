@@ -25,4 +25,4 @@ def test_print_statements():
     with open('assignment.py', 'r') as file:
         content = file.read()
         assert 'print(f"{assignment.quantity} {assignment.item}s size {assignment.size}")' in content
-        assert 'print(f"{assignment.item}s are ${price}")' in content
+        assert 'print(f"{assignment.item}s are $")' in content
