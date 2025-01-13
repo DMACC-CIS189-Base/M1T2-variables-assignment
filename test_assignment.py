@@ -26,4 +26,4 @@ def test_print_statements():
 
     # Check the captured output
     assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in result.stdout
-    assert f"{assignment.item}s are $" in captured.out
+    assert f"{assignment.item}s are $" in result.stdout
