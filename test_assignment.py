@@ -22,11 +22,8 @@ def test_size():
 
 def test_print_statements():
     # Run the assignment script
-    subprocess.run(['python3', 'assignment.py'])
-
-    # Capture the output
-    captured = capsys.readouterr()
+    result = subprocess.run(['python3', 'assignment.py'])
 
     # Check the captured output
-    assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in captured.out
+    assert f"{assignment.quantity} {assignment.item}s size {assignment.size}" in result.stdout
     assert f"{assignment.item}s are $" in captured.out
